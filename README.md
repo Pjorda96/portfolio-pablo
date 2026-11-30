@@ -65,7 +65,7 @@ El repositorio es público a propósito. Además de la web, es un escaparate té
 
 ## Desarrollo local
 
-Requisitos: Node.js 24 o superior (ver `.nvmrc`) y npm.
+Requisitos: Node.js 26 o superior (ver `.nvmrc`) y npm.
 
 ```bash
 npm ci
