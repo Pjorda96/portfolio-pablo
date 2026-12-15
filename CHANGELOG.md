@@ -2,6 +2,22 @@
 
 Las versiones y cómo se publican están descritas en [docs/VERSIONING.md](docs/VERSIONING.md).
 
+## 0.3.0
+
+### Features
+
+- El caso de estudio presenta Píxel y Papel como un estudio con dos productos, Nos Casamos (en producción) y A la Carta (próximamente), cada uno con su enlace.
+- El inicio y el asistente de IA también hablan de los dos productos.
+
+### Documentation
+
+- El README refleja la web publicada y lo que incluye.
+
+### Maintenance
+
+- Node 26 y dependencias al día.
+- Acciones de GitHub actualizadas (`cache` 6 y `upload-artifact` 7).
+
 ## 0.2.1
 
 ### Bug Fixes
