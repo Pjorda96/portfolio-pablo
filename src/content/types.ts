@@ -269,6 +269,12 @@ export interface ServicesContent {
 
 /* ------------------------------------------------------------------ case */
 
+/** A product of the case study, with its launch status and public page. */
+export interface CaseProduct extends TitledText {
+  status: string;
+  link: Link;
+}
+
 export interface CaseStudyContent {
   meta: PageMeta;
   hero: PageHero;
@@ -276,12 +282,13 @@ export interface CaseStudyContent {
   summary: string;
   facts: readonly { label: string; value: string }[];
   context: Section;
+  products: { title: string; items: readonly CaseProduct[] };
   challenge: Section & { items: readonly string[] };
   solution: Section & { items: readonly TitledText[] };
   role: Section;
   result: Section;
   stack: { title: string; items: readonly string[] };
-  /** Public link to the product. */
+  /** Public link to the studio's website. */
   link: Link;
   cta: CtaBlock;
 }

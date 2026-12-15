@@ -23,7 +23,7 @@ interface CasePixelYPapelPageProps {
   gallery?: readonly CaseImage[];
 }
 
-/** Link to the live product: opens in a new tab and says so. */
+/** Link to a public page of the studio: opens in a new tab and says so. */
 function ExternalLink({ link, newTab }: { link: ContentLink; newTab: string }) {
   return (
     <a
@@ -42,13 +42,13 @@ function ExternalLink({ link, newTab }: { link: ContentLink; newTab: string }) {
 }
 
 /**
- * Píxel y Papel case study: context, challenge, solution, role, result and
+ * Píxel y Papel case study: context, products, challenge, solution, role, result and
  * stack, written qualitatively as the partners approved it (no figures, no
  * screenshots). A gallery can be added later through the `gallery` prop.
  */
 export function CasePixelYPapelPage({ locale, content, gallery }: CasePixelYPapelPageProps) {
   const labels = caseLabels[locale];
-  const { context, challenge, solution, role, result, stack } = content;
+  const { context, products, challenge, solution, role, result, stack } = content;
 
   return (
     <PageTransition>
@@ -70,6 +70,24 @@ export function CasePixelYPapelPage({ locale, content, gallery }: CasePixelYPape
 
       <ContentSection id="case-context" title={context.title}>
         <Prose paragraphs={context.paragraphs} />
+      </ContentSection>
+
+      <ContentSection id="case-products" title={products.title}>
+        <ul className="grid gap-4 sm:grid-cols-2">
+          {products.items.map((product) => (
+            <li
+              key={product.title}
+              className="flex flex-col items-start gap-3 rounded-[14px] border border-line bg-surface p-5"
+            >
+              <p className="font-mono text-[11px] tracking-[0.12em] text-text-muted uppercase">
+                {product.status}
+              </p>
+              <h3 className="font-display text-xl leading-tight font-bold">{product.title}</h3>
+              <p className="mb-auto text-text-muted">{product.text}</p>
+              <ExternalLink link={product.link} newTab={labels.newTab} />
+            </li>
+          ))}
+        </ul>
       </ContentSection>
 
       <ContentSection id="case-challenge" title={challenge.title}>

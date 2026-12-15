@@ -22,6 +22,7 @@ describe.each(LOCALES)('CasePixelYPapelPage (%s)', (locale) => {
     const h2 = screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent);
     expect(h2).toEqual([
       c.context.title,
+      c.products.title,
       c.challenge.title,
       c.solution.title,
       c.role.title,
@@ -59,6 +60,27 @@ describe.each(LOCALES)('CasePixelYPapelPage (%s)', (locale) => {
       expect(link).toHaveAttribute('target', '_blank');
       expect(link.getAttribute('rel')).toContain('noopener');
       expect(link.querySelector('.sr-only')?.textContent).toMatch(/\S/);
+    }
+  });
+
+  it('links both products to their public pages only, with their status', () => {
+    setup();
+    const section = within(screen.getByRole('region', { name: c.products.title }));
+    const base = `https://www.pixelypapel.com${locale === 'es' ? '' : `/${locale}`}`;
+    expect(c.products.items.map((p) => p.link.href)).toEqual([
+      `${base}/nos-casamos`,
+      `${base}/a-la-carta`,
+    ]);
+    for (const p of c.products.items) {
+      expect(section.getByRole('heading', { level: 3, name: p.title })).toBeInTheDocument();
+      expect(section.getByText(p.status)).toBeInTheDocument();
+      const link = section.getByRole('link', { name: new RegExp(p.link.label) });
+      expect(link).toHaveAttribute('href', p.link.href);
+      expect(link).toHaveAttribute('target', '_blank');
+    }
+    // The menus are not indexed yet: no link may point at their host.
+    for (const link of screen.getAllByRole('link')) {
+      expect(link.getAttribute('href')).not.toContain('alacarta.pixelypapel.com');
     }
   });
 
