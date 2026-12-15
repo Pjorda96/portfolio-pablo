@@ -51,10 +51,10 @@ export const home: HomeContent = {
         landmark: 'Central Market',
         short: 'Projects',
         title: 'Projects',
-        text: 'Real products with real customers. Píxel y Papel, a project shared by four partners: wedding websites with RSVP, live since 2024.',
+        text: 'Real products with real customers. Píxel y Papel, a studio run by four partners: Nos Casamos, wedding websites live since 2024, and A la Carta, digital menus for restaurants, coming soon.',
         points: [
           'Píxel y Papel · co-founder and technical lead',
-          'Case study: context, challenge and solution',
+          'Case study: products, challenge and solution',
         ],
       },
       torre: {
@@ -135,7 +135,7 @@ export const home: HomeContent = {
   featuredCase: {
     kicker: 'Featured case',
     title: 'Píxel y Papel',
-    text: 'Wedding websites with RSVP, live since 2024. A project shared by four partners, where I lead everything technical.',
+    text: 'A studio run by four partners, where I lead everything technical. Its first product, Nos Casamos, creates wedding websites and has been live since 2024. The second, A la Carta, will soon bring restaurant menus to the phone.',
     role: 'Co-founder and technical lead',
     link: { label: 'Read the case study', href: routes.casePixelYPapel },
   },

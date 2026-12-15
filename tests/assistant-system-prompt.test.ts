@@ -25,6 +25,9 @@ describe.each(LOCALES)('assistant system prompt (%s)', (locale) => {
     }
     expect(prompt).toContain(c.casePixelYPapel.hero.lead);
     expect(prompt).toContain(c.casePixelYPapel.role.paragraphs[0]);
+    for (const p of c.casePixelYPapel.products.items) {
+      expect(prompt).toContain(`${p.title} (${p.status})`);
+    }
     expect(prompt).toContain(c.about.intro[0]);
     for (const f of c.faq.items) {
       expect(prompt).toContain(f.question);

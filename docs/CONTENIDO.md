@@ -24,7 +24,7 @@ Todo el copy de la web vive en `src/content/`, en español (`es/`) e inglés (`e
    - Sin cookies: desde F3 la detección de idioma y la cookie `NEXT_LOCALE` de next-intl están desactivadas; la URL decide el idioma.
    - Preferencias en `localStorage`: desde F3 se guarda el tema elegido (`pj-theme`: claro u oscuro; «Auto» no guarda nada). La hora de la ciudad no se guarda.
    - Edad mínima de 14 años (LOPDGDD) y fuero de Valencia.
-3. **Píxel y Papel.** Los socios han aprobado el caso tal como está: cualitativo, contigo como cofundador y responsable técnico de un proyecto de cuatro socios. No hay cifras ni capturas; se pueden añadir más adelante si los socios las facilitan. El stack listado (Next.js, React, TypeScript, Tailwind, next-intl, PostgreSQL, Vercel) lo he sacado de los repos `pixelypapel` y `wedding`: confírmalo.
+3. **Píxel y Papel.** Los socios aprueban el texto del caso: cualitativo, contigo como cofundador y responsable técnico de un estudio de cuatro socios con dos productos, Nos Casamos (en producción) y A la Carta (próximamente). A la Carta solo se enlaza a su página en pixelypapel.com: no se nombran restaurantes ni se enlazan sus cartas mientras no estén indexadas. No hay cifras ni capturas; se pueden añadir más adelante si los socios las facilitan. El stack listado (Next.js, React, TypeScript, Tailwind, next-intl, PostgreSQL, Auth.js, Jest, Cypress, Vercel) lo he sacado de los repos `pixelypapel` y `nos-casamos`: confírmalo.
 4. **Correo publicado.** `pjorda96@gmail.com` aparece en los textos legales, el aviso de privacidad del formulario y el mensaje de error genérico. Si más adelante usas un correo del dominio, cámbialo solo en `owner.ts`.
 
 ## Decisiones que conviene que revises
