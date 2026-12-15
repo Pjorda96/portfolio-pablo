@@ -51,10 +51,10 @@ export const home: HomeContent = {
         landmark: 'El Mercado Central',
         short: 'Proyectos',
         title: 'Proyectos',
-        text: 'Productos reales con clientes reales. Píxel y Papel, un proyecto de cuatro socios: webs de boda con confirmación de asistencia, en producción desde 2024.',
+        text: 'Productos reales con clientes reales. Píxel y Papel, un estudio de cuatro socios: Nos Casamos, webs de boda en producción desde 2024, y A la Carta, cartas digitales para restaurantes, próximamente.',
         points: [
           'Píxel y Papel · cofundador y responsable técnico',
-          'Caso de estudio: contexto, reto y solución',
+          'Caso de estudio: productos, reto y solución',
         ],
       },
       torre: {
@@ -136,7 +136,7 @@ export const home: HomeContent = {
   featuredCase: {
     kicker: 'Caso destacado',
     title: 'Píxel y Papel',
-    text: 'Webs de boda con confirmación de asistencia, en producción desde 2024. Un proyecto de cuatro socios en el que llevo toda la parte técnica.',
+    text: 'Un estudio de cuatro socios en el que llevo toda la parte técnica. Su primer producto, Nos Casamos, crea webs de boda y está en producción desde 2024. El segundo, A la Carta, llevará las cartas de restaurante al móvil próximamente.',
     role: 'Cofundador y responsable técnico',
     link: { label: 'Leer el caso', href: routes.casePixelYPapel },
   },
